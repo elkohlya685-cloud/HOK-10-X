@@ -14,4 +14,4 @@ Our Vision:
 Our Mission:
 Making advanced AI technology accessible to everyone, with powerful free tools and continuous innovation.
 
-Built for everyone. Powered by AI.
+Built for everyone. Powered by AI
