@@ -14,4 +14,4 @@ Make AI accessible to everyone, with powerful free tools and continuous innovati
 - Free AI Experiences
 - Continuous Development
 
-Welcome to HOK 10.
+Welcome to HOK 10
