@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d18">
+<title>HOK 10 — عالمك الذكي</title>
+<style>
+:root{--bg:#080d18;--panel:#111a2b;--panel2:#172338;--line:#263650;--text:#f4f7fb;--muted:#9aabc2;--orange:#ff941f;--blue:#4ea5ff;--green:#39c98a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% -10%,#172b49 0,transparent 38%),var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,Arial,sans-serif;min-height:100vh}
+button,input,textarea{font:inherit}button{cursor:pointer}.app{max-width:1050px;margin:auto;padding:18px 16px 100px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0 22px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:11px}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,var(--orange),#ffbd63);display:grid;place-items:center;color:#111827;font-weight:1000;font-size:19px;box-shadow:0 8px 30px #ff941f33}.brand h1{font-size:21px;margin:0;letter-spacing:.5px}.brand small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.pill{border:1px solid #31506f;background:#10233a;color:#b9d8ff;padding:8px 11px;border-radius:99px;font-size:11px}
+.hero{padding:34px 0 24px}.eyebrow{color:var(--orange);font-size:12px;font-weight:800;letter-spacing:.6px}.hero h2{font-size:clamp(28px,6vw,46px);line-height:1.2;margin:12px 0}.hero p{color:var(--muted);line-height:1.8;max-width:650px;margin:0}.hero strong{color:#fff}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.btn{border:0;border-radius:13px;padding:12px 17px;font-weight:800}.primary{background:var(--orange);color:#151b26}.secondary{background:#1b2b42;color:#e8f1ff;border:1px solid #344966}
+.section{margin-top:26px}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:13px}.section h3{font-size:18px;margin:0}.section-head span{font-size:11px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:17px;min-height:150px}.card .ico{font-size:23px}.card h4{margin:12px 0 7px;font-size:15px}.card p{margin:0;color:var(--muted);font-size:12px;line-height:1.7}.card button{margin-top:13px;background:#223753;border:1px solid #3b5676;color:#eaf3ff;border-radius:10px;padding:8px 11px;font-size:12px}
+.chatbox{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden}.chat-top{padding:15px 17px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.chat-top b{font-size:14px}.chat-top span{font-size:11px;color:var(--green)}.messages{padding:16px;min-height:120px;max-height:300px;overflow:auto;display:flex;flex-direction:column;gap:10px}.msg{padding:11px 13px;border-radius:14px;max-width:88%;font-size:13px;line-height:1.7;white-space:pre-wrap}.bot{background:#1a2a41;align-self:flex-start;border-bottom-right-radius:4px}.user{background:#70400f;align-self:flex-end;border-bottom-left-radius:4px}.composer{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}.composer input{min-width:0;flex:1;background:#0b1422;border:1px solid #2b3d56;border-radius:12px;padding:12px;color:white;outline:none}.composer button{background:var(--orange);border:0;border-radius:12px;padding:0 17px;font-weight:900}
+.idea{background:linear-gradient(120deg,#142d49,#172338);border:1px solid #31506f;border-radius:18px;padding:18px}.idea textarea{width:100%;min-height:88px;background:#0b1422;color:white;border:1px solid #2b3d56;border-radius:12px;padding:12px;resize:vertical;outline:none;margin:12px 0}.idea-result{display:none;background:#0b1728;border:1px solid #2b4664;border-radius:12px;padding:13px;color:#dceaff;font-size:13px;line-height:1.8;margin-top:10px}
+footer{text-align:center;color:#71839b;font-size:11px;margin-top:35px;line-height:1.8}
+.notice{margin-top:18px;padding:12px 14px;border:1px solid #5b4a2e;background:#241d12;border-radius:12px;color:#f6d6a4;font-size:11px;line-height:1.7}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.app{padding-inline:13px}.hero{padding-top:27px}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.card{min-height:unset}.pill{font-size:10px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+  <div class="brand"><div class="logo">H10</div><div><h1>HOK 10</h1><small>Your AI. Your Tools. Your Future.</small></div></div>
+  <div class="pill">نسخة تجريبية أولى</div>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">أهلاً بيك في عالم HOK 10</div>
+  <h2>فكرتك تستاهل<br><span style="color:var(--orange)">تتحول لحقيقة.</span></h2>
+  <p>مساحة واحدة تجمع المساعد الذكي، وأدوات الذكاء الاصطناعي، ومكان تبدأ منه تنفيذ أفكارك — بتجربة بسيطة ومناسبة للجميع.</p>
+  <div class="actions">
+    <button class="btn primary" onclick="document.getElementById('chat').scrollIntoView({behavior:'smooth'})">ابدأ مع المساعد</button>
+    <button class="btn secondary" onclick="document.getElementById('tools').scrollIntoView({behavior:'smooth'})">اكتشف الأدوات</button>
+  </div>
+</section>
+
+<section class="section" id="chat">
+  <div class="section-head"><h3>🤖 المساعد الذكي</h3><span>تجربة تفاعلية تجريبية</span></div>
+  <div class="chatbox">
+    <div class="chat-top"><b>HOK Assistant</b><span>● جاهز للتجربة</span></div>
+    <div class="messages" id="messages"><div class="msg bot">أهلاً بيك! أنا مساعد HOK 10 التجريبي. اكتبلي محتاج مساعدة في إيه، أو جرّب: «ساعدني أبدأ مشروع».</div></div>
+    <form class="composer" id="chatForm"><input id="chatInput" autocomplete="off" placeholder="اكتب رسالتك هنا..." aria-label="رسالتك"><button type="submit">إرسال</button></form>
+  </div>
+  <div class="notice">تنبيه: المحادثة هنا نموذج تجريبي بواجهة تفاعلية؛ ربط نموذج ذكاء اصطناعي حقيقي يحتاج إعداد خدمة خلفية ومفتاح API آمن.</div>
+</section>
+
+<section class="section" id="tools">
+  <div class="section-head"><h3>🧰 مركز أدوات AI</h3><span>مساحة قابلة للتطوير</span></div>
+  <div class="grid">
+    <article class="card"><div class="ico">✍️</div><h4>الكتابة وصناعة المحتوى</h4><p>أفكار منشورات، سكريبتات، وصف منتجات ورسائل.</p><button onclick="tool('الكتابة وصناعة المحتوى')">جرّب الأداة</button></article>
+    <article class="card"><div class="ico">🎨</div><h4>التصميم والصور</h4><p>تخطيط أفكار التصميم وتجهيز وصف للصورة المطلوبة.</p><button onclick="tool('التصميم والصور')">جرّب الأداة</button></article>
+    <article class="card"><div class="ico">🎬</div><h4>الفيديو</h4><p>أفكار فيديوهات وسيناريوهات ومشاهد قصيرة.</p><button onclick="tool('الفيديو')">جرّب الأداة</button></article>
+    <article class="card"><div class="ico">💻</div><h4>البرمجة</h4><p>فهم الأكواد وتخطيط المواقع والتطبيقات.</p><button onclick="tool('البرمجة')">جرّب الأداة</button></article>
+    <article class="card"><div class="ico">📚</div><h4>التعلّم</h4><p>تبسيط المعلومات وخطط مذاكرة وتعلّم مهارات.</p><button onclick="tool('التعلّم')">جرّب الأداة</button></article>
+    <article class="card"><div class="ico">📈</div><h4>الأعمال والتسويق</h4><p>أفكار مشاريع وخطط تسويق وتنظيم المهام.</p><button onclick="tool('الأعمال والتسويق')">جرّب الأداة</button></article>
+  </div>
+</section>
+
+<section class="section" id="build">
+  <div class="section-head"><h3>🚀 حوّل فكرتك لمشروع</h3><span>مساحة بناء الأفكار</span></div>
+  <div class="idea">
+    <b>ابدأ من أي فكرة — حتى لو لسه مش كاملة.</b>
+    <p style="color:var(--muted);font-size:12px;line-height:1.7">اكتب فكرتك، وهتظهرلك خطوات أولية تساعدك ترتبها.</p>
+    <textarea id="ideaInput" placeholder="مثال: عايز أعمل تطبيق يساعد الطلبة ينظموا وقتهم..."></textarea>
+    <button class="btn primary" onclick="buildIdea()">رتّب فكرتي</button>
+    <div class="idea-result" id="ideaResult"></div>
+  </div>
+</section>
+<footer>HOK 10 © 2026 — نسخة أولية قابلة للتطوير<br>هدفنا: ذكاء اصطناعي أقرب وأسهل للجميع.</footer>
+</div>
+<script>
+const messages=document.getElementById('messages');
+function addMessage(text,kind){const d=document.createElement('div');d.className='msg '+kind;d.textContent=text;messages.appendChild(d);messages.scrollTop=messages.scrollHeight}
+function reply(text){
+ const t=text.trim();
+ if(!t)return;
+ const low=t.toLowerCase();
+ if(low.includes('مشروع')||low.includes('فكرة')) return 'خلينا نقسمها ببساطة:\\n1) مين الشخص اللي هتساعده؟\\n2) إيه المشكلة اللي بتحلها؟\\n3) إيه أبسط نسخة ممكن نجربها؟\\n\\nابدأ بوصف الفكرة في سطرين.';
+ if(low.includes('مذاكرة')||low.includes('تعلم')||low.includes('اتعلم')) return 'نقدر نبدأ بخطة صغيرة: حدّد هدف واحد، خصص 25 دقيقة يوميًا، وبعد كل جلسة اكتب 3 نقاط اتعلمتها. قولي المجال والمستوى عشان نرتب خطة مناسبة.';
+ if(low.includes('تسويق')||low.includes('بيع')) return 'ابدأ بتحديد العميل المناسب، والمشكلة اللي بتساعده يحلها، وبعدها اكتب رسالة واضحة فيها فائدة حقيقية ودعوة بسيطة للتواصل — من غير وعود مبالغ فيها.';
+ if(low.includes('تصميم')||low.includes('صورة')) return 'قبل التصميم حدّد: الهدف، الجمهور، المقاس، الألوان، والنص الأساسي. اكتبلي التفاصيل دي وأنا أساعدك تجهز وصف تصميم واضح.';
+ return 'وصلتني رسالتك. دي نسخة تجريبية من مساعد HOK 10، ولسه محتاجة ربط بخدمة ذكاء اصطناعي حقيقية عشان ترد على أي سؤال بشكل مباشر. حاليًا أقدر أساعدك بأمثلة وخطوات مبدئية — جرّب تسأل عن مشروع أو تعلّم أو تسويق.';
+}
+document.getElementById('chatForm').addEventListener('submit',e=>{e.preventDefault();const input=document.getElementById('chatInput');const v=input.value; if(!v.trim())return;addMessage(v,'user');input.value='';setTimeout(()=>addMessage(reply(v),'bot'),250)});
+function tool(name){document.getElementById('chatInput').value='ساعدني في '+name;document.getElementById('chat').scrollIntoView({behavior:'smooth'});document.getElementById('chatInput').focus()}
+function buildIdea(){const v=document.getElementById('ideaInput').value.trim();const r=document.getElementById('ideaResult');if(!v){r.style.display='block';r.textContent='اكتب فكرتك الأول، حتى لو في جملة واحدة.';return}r.style.display='block';r.textContent='فكرتك: '+v+'\\n\\nالخطوة 1: حدّد المستخدم المستفيد.\\nالخطوة 2: اكتب المشكلة التي تحلها الفكرة.\\nالخطوة 3: اختر ميزة واحدة أساسية للنسخة الأولى.\\nالخطوة 4: اعرضها على 3 أشخاص من الفئة المستهدفة وخد رأيهم.\\n\\nدي بداية تنظيمية، ونقدر نفصّل كل خطوة بعد كده.'}
+</script>
+</body>
+</html>
